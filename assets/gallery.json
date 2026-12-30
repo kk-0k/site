@@ -1,5 +1,27 @@
 [
   {
+    "id": "parallax-007",
+    "title": "flash // test",
+    "description": "",
+    "aspectRatio": 0.8,
+    "mode": "pingpong",
+    "direction": 1,
+    "paths": {
+      "thumb": [
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/007/t1.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/007/t2.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/007/t3.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/007/t4.webp"
+      ],
+      "full": [
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/007/f1.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/007/f2.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/007/f3.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/007/f4.webp"
+      ]
+    }
+  },
+  {
     "id": "parallax-006",
     "title": "tree // time",
     "description": "",
