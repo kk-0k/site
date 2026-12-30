@@ -1,5 +1,27 @@
 [
   {
+    "id": "parallax-019",
+    "title": "snowfall // brut",
+    "description": "",
+    "aspectRatio": 0.8,
+    "mode": "pingpong",
+    "direction": 1,
+    "paths": {
+      "thumb": [
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/019/t1.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/019/t2.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/019/t3.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/019/t4.webp"
+      ],
+      "full": [
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/019/f1.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/019/f2.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/019/f3.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/019/f4.webp"
+      ]
+    }
+  },
+  {
     "id": "parallax-018",
     "title": "di-octo // conoco",
     "description": "",
