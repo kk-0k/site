@@ -1,5 +1,27 @@
 [
   {
+    "id": "parallax-100",
+    "title": "sl // k",
+    "description": "",
+    "aspectRatio": 0.8,
+    "mode": "pingpong",
+    "direction": 1,
+    "paths": {
+      "thumb": [
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/100/t1.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/100/t2.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/100/t3.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/100/t4.webp"
+      ],
+      "full": [
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/100/f1.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/100/f2.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/100/f3.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/100/f4.webp"
+      ]
+    }
+  },
+  {
     "id": "parallax-099",
     "title": "rosie // good",
     "description": "",
