@@ -1,5 +1,27 @@
 [
   {
+    "id": "parallax-088",
+    "title": "pong // no",
+    "description": "",
+    "aspectRatio": 0.8,
+    "mode": "pingpong",
+    "direction": 1,
+    "paths": {
+      "thumb": [
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/088/t1.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/088/t2.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/088/t3.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/088/t4.webp"
+      ],
+      "full": [
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/088/f1.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/088/f2.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/088/f3.webp",
+        "https://pub-1eacee35c19849e0b64e0113230bd186.r2.dev/parallaxes/088/f4.webp"
+      ]
+    }
+  },
+  {
     "id": "parallax-087",
     "title": "?? // ??",
     "description": "",
